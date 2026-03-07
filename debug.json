@@ -1,0 +1,571 @@
+{
+  "type": "Video",
+  "video_id": "s7Wd8UOCApM",
+  "title": {
+    "text": "Adele - Skyfall (Tradução/Legendado) (Live One Night Only)",
+    "runs": [
+      {
+        "text": "Adele - Skyfall (Tradução/Legendado) (Live One Night Only)",
+        "bold": false,
+        "bracket": false,
+        "deemphasize": false,
+        "italics": false,
+        "strikethrough": false,
+        "error_underline": false,
+        "underline": false
+      }
+    ],
+    "accessibility": {
+      "accessibility_data": {
+        "label": "Adele - Skyfall (Tradução/Legendado) (Live One Night Only) 4 minutes, 26 seconds"
+      }
+    },
+    "rtl": false
+  },
+  "snippets": [
+    {
+      "text": {
+        "text": "MINHAS OUTRAS CONTAS: • INSTAGRAM: @musicas.top.vib • TIKTOK: musicas.top.vib • ENTRE NO CANAL PRA CURTIR ...",
+        "runs": [
+          {
+            "text": "MINHAS OUTRAS CONTAS: • INSTAGRAM: @",
+            "bold": false,
+            "bracket": false,
+            "deemphasize": false,
+            "italics": false,
+            "strikethrough": false,
+            "error_underline": false,
+            "underline": false
+          },
+          {
+            "text": "musicas",
+            "bold": true,
+            "bracket": false,
+            "deemphasize": false,
+            "italics": false,
+            "strikethrough": false,
+            "error_underline": false,
+            "underline": false
+          },
+          {
+            "text": ".top.vib • TIKTOK: ",
+            "bold": false,
+            "bracket": false,
+            "deemphasize": false,
+            "italics": false,
+            "strikethrough": false,
+            "error_underline": false,
+            "underline": false
+          },
+          {
+            "text": "musicas",
+            "bold": true,
+            "bracket": false,
+            "deemphasize": false,
+            "italics": false,
+            "strikethrough": false,
+            "error_underline": false,
+            "underline": false
+          },
+          {
+            "text": ".top.vib • ENTRE NO CANAL PRA CURTIR ...",
+            "bold": false,
+            "bracket": false,
+            "deemphasize": false,
+            "italics": false,
+            "strikethrough": false,
+            "error_underline": false,
+            "underline": false
+          }
+        ],
+        "rtl": false
+      },
+      "hover_text": {
+        "text": "From the video description",
+        "runs": [
+          {
+            "text": "From the video description",
+            "bold": false,
+            "bracket": false,
+            "deemphasize": false,
+            "italics": false,
+            "strikethrough": false,
+            "error_underline": false,
+            "underline": false
+          }
+        ],
+        "rtl": false
+      }
+    }
+  ],
+  "expandable_metadata": null,
+  "thumbnails": [
+    {
+      "url": "https://i.ytimg.com/vi/s7Wd8UOCApM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAKGuXZBohYzy5J6ktomVCmJ8J2mw",
+      "width": 720,
+      "height": 404
+    },
+    {
+      "url": "https://i.ytimg.com/vi/s7Wd8UOCApM/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQEFVf8J007RJo2_x-mx7I1lAFHw",
+      "width": 360,
+      "height": 202
+    }
+  ],
+  "thumbnail_overlays": [
+    {
+      "type": "ThumbnailOverlayTimeStatus",
+      "text": "4:26",
+      "style": "DEFAULT"
+    },
+    {
+      "type": "ThumbnailOverlayToggleButton",
+      "is_toggled": false,
+      "icon_type": {
+        "toggled": "CHECK",
+        "untoggled": "WATCH_LATER"
+      },
+      "tooltip": {
+        "toggled": "Added",
+        "untoggled": "Watch later"
+      },
+      "toggled_endpoint": {
+        "type": "NavigationEndpoint",
+        "name": "playlistEditEndpoint",
+        "payload": {
+          "playlistId": "WL",
+          "actions": [
+            {
+              "action": "ACTION_REMOVE_VIDEO_BY_VIDEO_ID",
+              "removedVideoId": "s7Wd8UOCApM"
+            }
+          ]
+        },
+        "metadata": {
+          "api_url": "browse/edit_playlist",
+          "send_post": true
+        },
+        "command": {
+          "type": "PlaylistEditEndpoint"
+        }
+      },
+      "untoggled_endpoint": {
+        "type": "NavigationEndpoint",
+        "name": "playlistEditEndpoint",
+        "payload": {
+          "playlistId": "WL",
+          "actions": [
+            {
+              "addedVideoId": "s7Wd8UOCApM",
+              "action": "ACTION_ADD_VIDEO"
+            }
+          ]
+        },
+        "metadata": {
+          "api_url": "browse/edit_playlist",
+          "send_post": true
+        },
+        "command": {
+          "type": "PlaylistEditEndpoint"
+        }
+      }
+    },
+    {
+      "type": "ThumbnailOverlayToggleButton",
+      "icon_type": {
+        "toggled": "PLAYLIST_ADD_CHECK",
+        "untoggled": "ADD_TO_QUEUE_TAIL"
+      },
+      "tooltip": {
+        "toggled": "Added",
+        "untoggled": "Add to queue"
+      },
+      "untoggled_endpoint": {
+        "type": "NavigationEndpoint",
+        "name": "signalServiceEndpoint",
+        "payload": {
+          "signal": "CLIENT_SIGNAL",
+          "actions": [
+            {
+              "addToPlaylistCommand": {
+                "openMiniplayer": true,
+                "videoId": "s7Wd8UOCApM",
+                "listType": "PLAYLIST_EDIT_LIST_TYPE_QUEUE",
+                "onCreateListCommand": {
+                  "clickTrackingParams": "CLQCEMfsBBgCIhMI59XCvaLVkQMV37aVAh3JhDX2ygEEsC9JeQ==",
+                  "commandMetadata": {
+                    "webCommandMetadata": {
+                      "sendPost": true,
+                      "apiUrl": "/youtubei/v1/playlist/create"
+                    }
+                  },
+                  "createPlaylistServiceEndpoint": {
+                    "videoIds": [
+                      "s7Wd8UOCApM"
+                    ],
+                    "params": "CAQ%3D"
+                  }
+                },
+                "videoIds": [
+                  "s7Wd8UOCApM"
+                ]
+              }
+            }
+          ]
+        },
+        "metadata": {
+          "send_post": true
+        },
+        "command": {
+          "type": "SignalServiceEndpoint",
+          "actions": [
+            {
+              "type": "AddToPlaylistCommand",
+              "open_miniplayer": true,
+              "video_id": "s7Wd8UOCApM",
+              "list_type": "PLAYLIST_EDIT_LIST_TYPE_QUEUE",
+              "endpoint": {
+                "type": "NavigationEndpoint",
+                "name": "createPlaylistServiceEndpoint",
+                "payload": {
+                  "videoIds": [
+                    "s7Wd8UOCApM"
+                  ],
+                  "params": "CAQ%3D"
+                },
+                "metadata": {
+                  "api_url": "playlist/create",
+                  "send_post": true
+                },
+                "command": {
+                  "type": "CreatePlaylistServiceEndpoint"
+                }
+              },
+              "video_ids": [
+                "s7Wd8UOCApM"
+              ]
+            }
+          ],
+          "signal": "CLIENT_SIGNAL"
+        }
+      }
+    },
+    {
+      "type": "ThumbnailOverlayNowPlaying",
+      "text": "Now playing"
+    },
+    {
+      "type": "ThumbnailOverlayLoadingPreview",
+      "text": {
+        "text": "Keep hovering to play",
+        "runs": [
+          {
+            "text": "Keep hovering to play",
+            "bold": false,
+            "bracket": false,
+            "deemphasize": false,
+            "italics": false,
+            "strikethrough": false,
+            "error_underline": false,
+            "underline": false
+          }
+        ],
+        "rtl": false
+      }
+    }
+  ],
+  "rich_thumbnail": [
+    {
+      "url": "https://i.ytimg.com/an_webp/s7Wd8UOCApM/mqdefault_6s.webp?du=3000&sqp=CLf2rMoG&rs=AOn4CLCyqAWqk9vDQuM6pbPxmckTevFTxQ",
+      "width": 320,
+      "height": 180
+    }
+  ],
+  "author": {
+    "id": "UClOt8KPNBA1yC7c8DM5riKg",
+    "name": "M.T.V Traduções",
+    "thumbnails": [
+      {
+        "url": "https://yt3.ggpht.com/YBpJ1rQwg_Au21VFq6tzntZzcfQtJQ_puruavU_x2S69-ruJI2jolniP2-IY8Ch6TTj_uzqsdQ=s68-c-k-c0x00ffffff-no-rj",
+        "width": 68,
+        "height": 68
+      }
+    ],
+    "endpoint": {
+      "type": "NavigationEndpoint",
+      "name": "browseEndpoint",
+      "payload": {
+        "browseId": "UClOt8KPNBA1yC7c8DM5riKg",
+        "canonicalBaseUrl": "/@M.T.VTradu%C3%A7%C3%B5es"
+      },
+      "metadata": {
+        "url": "/@M.T.VTradu%C3%A7%C3%B5es",
+        "page_type": "WEB_PAGE_TYPE_CHANNEL",
+        "api_url": "browse"
+      },
+      "command": {
+        "type": "BrowseEndpoint"
+      }
+    },
+    "badges": [],
+    "url": "https://www.youtube.com/@M.T.VTradu%C3%A7%C3%B5es"
+  },
+  "badges": [],
+  "endpoint": {
+    "type": "NavigationEndpoint",
+    "name": "watchEndpoint",
+    "payload": {
+      "videoId": "s7Wd8UOCApM",
+      "playlistId": "RDs7Wd8UOCApM",
+      "params": "OAHAAQGqAw5Ta3lmYWxsIG11c2ljYboDCgiC1Krmjtnp9Q26AwsI0ZX17pKD-JD9AboDCwjqy7zZ3uS0zbEBugMPEg1SRERldW15T3pLcWdJugMKCJrhjvWk0bz4CLoDCgj8ldKgzbmCvhe6AwsIpo6Ys__L-LC9AboDCwjVlsHB8YWYkN8BugMLCJyV7fLp6IL0qwG6AwsI5Nma_ajJ1N2NAboDCgiTg6ePuPz-6Fm6AwsIg6vF9qjg16ioAboDCgiAu9_j1d62_Dy6AwoI8vy3sP_T99UfugMKCOfA3OCizd7WeLoDCgiZn5Pw0qXT9E66AwoIrO6O4_yowOo6ugMLCOj16ZvLoK3f3wG6AwsImMay_rSd2YnmAbgFAQ%3D%3D",
+      "playerParams": "ygUOU2t5ZmFsbCBtdXNpY2GgBwE%3D",
+      "loggingContext": {
+        "vssLoggingContext": {
+          "serializedContextData": "Gg1SRHM3V2Q4VU9DQXBN"
+        }
+      },
+      "watchEndpointSupportedOnesieConfig": {
+        "html5PlaybackOnesieConfig": {
+          "commonConfig": {
+            "url": "https://rr1---sn-fpoqmoxufvg3n-b01e.googlevideo.com/initplayback?source=youtube&oeis=1&c=WEB&oad=3200&ovd=3200&oaad=11000&oavd=11000&ocs=700&oewis=1&oputc=1&ofpcc=1&msp=1&odepv=1&oreouc=1&id=b3b59df143820293&ip=2804%3Aa84%3A4126%3A9200%3Ad875%3A28df%3A243d%3Ac2e9&initcwndbps=1470000&mt=1766545991&oweuc=&pxtags=Cg4KAnR4Egg1MTUzOTgzMA&rxtags=Cg4KAnR4Egg1MTUzOTgzMA%2CCg4KAnR4Egg1MTUzOTgzMQ"
+          }
+        }
+      }
+    },
+    "metadata": {
+      "url": "/watch?v=s7Wd8UOCApM&list=RDs7Wd8UOCApM&start_radio=1&pp=ygUOU2t5ZmFsbCBtdXNpY2GgBwE%3D",
+      "page_type": "WEB_PAGE_TYPE_WATCH",
+      "api_url": "/player"
+    },
+    "command": {
+      "type": "WatchEndpoint"
+    }
+  },
+  "published": {
+    "text": "2 years ago",
+    "rtl": false
+  },
+  "view_count": {
+    "text": "1,192,172 views",
+    "rtl": false
+  },
+  "short_view_count": {
+    "text": "1.1M views",
+    "accessibility": {
+      "accessibility_data": {
+        "label": "1.1 million views"
+      }
+    },
+    "rtl": false
+  },
+  "length_text": {
+    "text": "4:26",
+    "accessibility": {
+      "accessibility_data": {
+        "label": "4 minutes, 26 seconds"
+      }
+    },
+    "rtl": false
+  },
+  "show_action_menu": false,
+  "is_watched": false,
+  "menu": {
+    "type": "Menu",
+    "items": [
+      {
+        "type": "MenuServiceItem",
+        "text": "Add to queue",
+        "icon_type": "ADD_TO_QUEUE_TAIL",
+        "endpoint": {
+          "type": "NavigationEndpoint",
+          "name": "signalServiceEndpoint",
+          "payload": {
+            "signal": "CLIENT_SIGNAL",
+            "actions": [
+              {
+                "addToPlaylistCommand": {
+                  "openMiniplayer": true,
+                  "videoId": "s7Wd8UOCApM",
+                  "listType": "PLAYLIST_EDIT_LIST_TYPE_QUEUE",
+                  "onCreateListCommand": {
+                    "clickTrackingParams": "CLkCEP6YBBgRIhMI59XCvaLVkQMV37aVAh3JhDX2ygEEsC9JeQ==",
+                    "commandMetadata": {
+                      "webCommandMetadata": {
+                        "sendPost": true,
+                        "apiUrl": "/youtubei/v1/playlist/create"
+                      }
+                    },
+                    "createPlaylistServiceEndpoint": {
+                      "videoIds": [
+                        "s7Wd8UOCApM"
+                      ],
+                      "params": "CAQ%3D"
+                    }
+                  },
+                  "videoIds": [
+                    "s7Wd8UOCApM"
+                  ],
+                  "videoCommand": {
+                    "clickTrackingParams": "CLkCEP6YBBgRIhMI59XCvaLVkQMV37aVAh3JhDX2ygEEsC9JeQ==",
+                    "commandMetadata": {
+                      "webCommandMetadata": {
+                        "url": "/watch?v=s7Wd8UOCApM",
+                        "webPageType": "WEB_PAGE_TYPE_WATCH",
+                        "rootVe": 3832
+                      }
+                    },
+                    "watchEndpoint": {
+                      "videoId": "s7Wd8UOCApM",
+                      "watchEndpointSupportedOnesieConfig": {
+                        "html5PlaybackOnesieConfig": {
+                          "commonConfig": {
+                            "url": "https://rr1---sn-fpoqmoxufvg3n-b01e.googlevideo.com/initplayback?source=youtube&oeis=1&c=WEB&oad=3200&ovd=3200&oaad=11000&oavd=11000&ocs=700&oewis=1&oputc=1&ofpcc=1&msp=1&odepv=1&oreouc=1&id=b3b59df143820293&ip=2804%3Aa84%3A4126%3A9200%3Ad875%3A28df%3A243d%3Ac2e9&initcwndbps=1470000&mt=1766545991&oweuc=&pxtags=Cg4KAnR4Egg1MTUzOTgzMA&rxtags=Cg4KAnR4Egg1MTUzOTgzMA%2CCg4KAnR4Egg1MTUzOTgzMQ"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "metadata": {
+            "send_post": true
+          },
+          "command": {
+            "type": "SignalServiceEndpoint",
+            "actions": [
+              {
+                "type": "AddToPlaylistCommand",
+                "open_miniplayer": true,
+                "video_id": "s7Wd8UOCApM",
+                "list_type": "PLAYLIST_EDIT_LIST_TYPE_QUEUE",
+                "endpoint": {
+                  "type": "NavigationEndpoint",
+                  "name": "createPlaylistServiceEndpoint",
+                  "payload": {
+                    "videoIds": [
+                      "s7Wd8UOCApM"
+                    ],
+                    "params": "CAQ%3D"
+                  },
+                  "metadata": {
+                    "api_url": "playlist/create",
+                    "send_post": true
+                  },
+                  "command": {
+                    "type": "CreatePlaylistServiceEndpoint"
+                  }
+                },
+                "video_ids": [
+                  "s7Wd8UOCApM"
+                ]
+              }
+            ],
+            "signal": "CLIENT_SIGNAL"
+          }
+        }
+      },
+      {
+        "type": "MenuNavigationItem",
+        "text": "Save to playlist",
+        "icon_type": "BOOKMARK_BORDER",
+        "endpoint": {
+          "type": "NavigationEndpoint",
+          "name": "signInEndpoint",
+          "payload": {
+            "nextEndpoint": {
+              "clickTrackingParams": "CLgCEJSsCRgSIhMI59XCvaLVkQMV37aVAh3JhDX2ygEEsC9JeQ==",
+              "showSheetCommand": {
+                "panelLoadingStrategy": {
+                  "requestTemplate": {
+                    "panelId": "PAadd_to_playlist",
+                    "params": "-gYNCgtzN1dkOFVPQ0FwTQ%3D%3D"
+                  }
+                }
+              }
+            }
+          },
+          "next_endpoint": {
+            "type": "NavigationEndpoint",
+            "name": "showSheetCommand",
+            "payload": {
+              "panelLoadingStrategy": {
+                "requestTemplate": {
+                  "panelId": "PAadd_to_playlist",
+                  "params": "-gYNCgtzN1dkOFVPQ0FwTQ%3D%3D"
+                }
+              }
+            },
+            "metadata": {}
+          },
+          "metadata": {
+            "url": "https://accounts.google.com/ServiceLogin?service=youtube&uilel=3&passive=true&continue=https%3A%2F%2Fwww.youtube.com%2Fsignin%3Faction_handle_signin%3Dtrue%26app%3Ddesktop%26hl%3Den&hl=en",
+            "page_type": "WEB_PAGE_TYPE_UNKNOWN"
+          }
+        }
+      },
+      {
+        "type": "MenuServiceItemDownload",
+        "has_separator": false,
+        "endpoint": {
+          "type": "NavigationEndpoint",
+          "name": "offlineVideoEndpoint",
+          "payload": {
+            "videoId": "s7Wd8UOCApM",
+            "onAddCommand": {
+              "clickTrackingParams": "CLcCENGqBRgTIhMI59XCvaLVkQMV37aVAh3JhDX2ygEEsC9JeQ==",
+              "getDownloadActionCommand": {
+                "videoId": "s7Wd8UOCApM",
+                "params": "CAIQAA%3D%3D",
+                "isCrossDeviceDownload": false
+              }
+            }
+          },
+          "metadata": {}
+        }
+      },
+      {
+        "type": "MenuServiceItem",
+        "text": "Share",
+        "icon_type": "SHARE",
+        "endpoint": {
+          "type": "NavigationEndpoint",
+          "name": "shareEntityServiceEndpoint",
+          "payload": {
+            "serializedShareEntity": "CgtzN1dkOFVPQ0FwTQ%3D%3D",
+            "commands": [
+              {
+                "clickTrackingParams": "CLMCENwwGAEiEwjn1cK9otWRAxXftpUCHcmENfbKAQSwL0l5",
+                "openPopupAction": {
+                  "popup": {
+                    "unifiedSharePanelRenderer": {
+                      "trackingParams": "CLYCEI5iIhMI59XCvaLVkQMV37aVAh3JhDX2",
+                      "showLoadingSpinner": true
+                    }
+                  },
+                  "popupType": "DIALOG",
+                  "beReused": true
+                }
+              }
+            ]
+          },
+          "metadata": {
+            "api_url": "share/get_share_panel",
+            "send_post": true
+          },
+          "command": {
+            "type": "ShareEntityServiceEndpoint"
+          }
+        }
+      }
+    ],
+    "flexible_items": [],
+    "top_level_buttons": [],
+    "accessibility": {
+      "accessibility_data": {
+        "label": "Action menu"
+      }
+    }
+  },
+  "search_video_result_entity_key": "EgtzN1dkOFVPQ0FwTSDnAigB"
+}

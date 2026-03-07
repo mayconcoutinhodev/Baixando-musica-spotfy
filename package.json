@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "youtubei.js": "^16.0.1",
+    "ytdl-core": "^4.11.5"
+  }
+}
